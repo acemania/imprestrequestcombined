@@ -1,0 +1,351 @@
+.imprestRequestCombined {
+  background-color: "[theme:white, default:#ffffff]";
+  color: "[theme:themePrimary, default:#0078d4]";
+  padding: 0.5rem;
+}
+
+.imprestRequestMultiple {
+  background-color: "[theme:white, default:#ffffff]";
+  color: "[theme:themePrimary, default:#0078d4]";
+  padding: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .folioNumber {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 10px 0;
+    color: "[theme:themePrimary, default:#0078d4]";
+  }
+
+  .title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 20px 0 15px 0;
+    color: "[theme:themePrimary, default:#0078d4]";
+  }
+
+  .tableWrapper {
+    margin: 20px 0;
+    overflow-x: auto;
+    border: 1px solid "[theme:neutralLighter, default:#f0f0f0]";
+    border-radius: 2px;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: "[theme:white, default:#ffffff]";
+
+    thead {
+      background-color: "[theme:neutralLighter, default:#f3f2f1]";
+      border-bottom: 2px solid "[theme:neutralLight, default:#e1dfdd]";
+    }
+
+    th {
+      padding: 12px 8px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 13px;
+      color: "[theme:themePrimary, default:#0078d4]";
+      border-right: 1px solid "[theme:neutralLight, default:#e1dfdd]";
+
+      &:last-child {
+        border-right: none;
+      }
+    }
+
+    td {
+      padding: 12px 8px;
+      border-bottom: 1px solid "[theme:neutralLighter, default:#f0f0f0]";
+      border-right: 1px solid "[theme:neutralLighter, default:#f0f0f0]";
+
+      &:last-child {
+        border-right: none;
+      }
+
+      input {
+        width: 100%;
+        padding: 6px 8px;
+        border: 1px solid "[theme:neutralLight, default:#c8c6c4]";
+        border-radius: 2px;
+        font-size: 13px;
+        font-family: inherit;
+        box-sizing: border-box;
+
+        &:focus {
+          outline: none;
+          border-color: "[theme:themePrimary, default:#0078d4]";
+          box-shadow: 0 0 0 1px "[theme:themePrimary, default:#0078d4]";
+        }
+      }
+    }
+  }
+
+  .tableRow {
+    &:hover {
+      background-color: "[theme:neutralLighter, default:#f3f2f1]";
+    }
+  }
+
+  .totalCell {
+    font-weight: 600;
+    color: "[theme:themePrimary, default:#0078d4]";
+    text-align: right;
+  }
+
+  .buttonGroup {
+    margin: 20px 0;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .actionGroup {
+    margin: 30px 0 20px 0;
+    display: flex;
+    gap: 8px;
+    border-top: 1px solid "[theme:neutralLighter, default:#f0f0f0]";
+    padding-top: 20px;
+  }
+
+  .btnPrimary,
+  .btnSuccess,
+  .btnSecondary {
+    padding: 8px 16px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+
+    &:hover {
+      text-decoration: none;
+    }
+
+    &:active {
+      outline: none;
+    }
+  }
+
+  .btnPrimary {
+    background-color: "[theme:themePrimary, default:#0078d4]";
+    color: "[theme:white, default:#ffffff]";
+    border-color: "[theme:themeDarker, default:#005a9e]";
+
+    &:hover {
+      background-color: "[theme:themeDarker, default:#005a9e]";
+    }
+
+    &:disabled {
+      background-color: "[theme:neutralLight, default:#c8c6c4]";
+      color: "[theme:neutralTertiary, default:#a19f9d]";
+      cursor: not-allowed;
+    }
+  }
+
+  .btnSuccess {
+    background-color: "[theme:success, default:#107c10]";
+    color: "[theme:white, default:#ffffff]";
+    border-color: "[theme:successLight, default:#107c10]";
+
+    &:hover {
+      background-color: "[theme:successDark, default:#004b50]";
+    }
+
+    &:disabled {
+      background-color: "[theme:neutralLight, default:#c8c6c4]";
+      color: "[theme:neutralTertiary, default:#a19f9d]";
+      cursor: not-allowed;
+    }
+  }
+
+  .btnSecondary {
+    background-color: "[theme:white, default:#ffffff]";
+    color: "[theme:themePrimary, default:#0078d4]";
+    border-color: "[theme:themePrimary, default:#0078d4]";
+
+    &:hover {
+      background-color: "[theme:neutralLighter, default:#f3f2f1]";
+    }
+
+    &:disabled {
+      background-color: "[theme:white, default:#ffffff]";
+      color: "[theme:neutralTertiary, default:#a19f9d]";
+      border-color: "[theme:neutralTertiary, default:#a19f9d]";
+      cursor: not-allowed;
+    }
+  }
+
+  button.removeBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 4px 8px;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 1;
+      background-color: "[theme:neutralLighter, default:#f3f2f1]";
+      border-radius: 2px;
+    }
+  }
+
+  /////////////////////////////////////////////////code for imprest request form design ends here
+  /// 
+  /// 
+  /// .imprestRequest {
+  background-color: "[theme:white, default:#ffffff]";
+  color: "[theme:themePrimary, default:#0078d4]";
+  padding: 0.5rem;
+}
+
+/* container: 3 equal columns, consistent row heights (based on content) */
+.formContainer {
+  display: grid;
+  /* changed minmax to ensure columns are never smaller than 220px on large screens */
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px 22px;
+  /* row-gap column-gap */
+  padding: 18px;
+  box-sizing: border-box;
+  align-items: start;
+  /* *** KEY CHANGE: Allows rows to grow based on content (e.g., textarea) *** */
+  grid-auto-rows: max-content;
+  margin: 20px 80px 20px 80px;
+  border: 2px solid #66f507;
+  border-radius: 20px;
+  background-color: #f9f9f9;
+
+}
+
+.formHeading {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+// /* each field stacks label above control */
+// .formContainer {
+//   display: flex;
+//   flex-direction: column;
+//   justify-content: flex-start;
+//   box-sizing: border-box;
+//   /* Removed min-height to allow content to dictate height, preventing overlap */
+//   /* min-height: 48px; */
+// }
+/* labels always above inputs and aligned uniformly */
+.formContainer label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+
+
+/* inputs and selects and textareas use same baseline height and full width */
+.formContainer input[type="text"],
+.formContainer input[type="number"],
+.formContainer input[type="date"],
+.formContainer select,
+.formContainer textarea {
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 12px;
+
+}
+
+.formButtons {
+  margin: 50px 80px 50px 80px;
+  text-align: center;
+  border-radius: 10px;
+
+
+}
+
+.formButtons button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bolder;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #4CAF50;
+  color: white;
+  width: 20%;
+}
+
+.formButtons savebtn {
+  background-color: #4CAF50;
+
+}
+
+.formButtons cancelbtn {
+
+  background-color: #af6a4c;
+
+}
+
+
+/* textarea gets taller height but keeps same top alignment */
+.formContainer textarea {
+  height: 84px;
+  /* taller height */
+  resize: vertical;
+  line-height: 1.4;
+  /* Adjusted line-height for multi-line text */
+}
+
+
+/* make long fields span all 3 columns */
+.fullWidth {
+  grid-column: span 3;
+}
+
+/* responsive adjustments */
+@media (max-width: 1024px) {
+  .formContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fullWidth {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .formContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .fullWidth {
+    grid-column: span 1;
+  }
+
+}
+
+.popupButton {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}

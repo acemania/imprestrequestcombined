@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://oagkenya.sharepoint.com/sites/OagHome/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "dc749619-c190-4bae-9ca4-5d36d0a8654a",
+        "PageType": 8,
+        "RootFolder": "/sites/OagHome/Lists/Imprest%20Request",
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "imprestRequestCombined_NewForm": {
+      "pageUrl": "https://oagkenya.sharepoint.com/sites/OagHome/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "dc749619-c190-4bae-9ca4-5d36d0a8654a",
+        "PageType": 8,
+        "RootFolder": "/sites/OagHome/Lists/Imprest%20Request",
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "imprestRequestCombined_EditForm": {
+      "pageUrl": "https://oagkenya.sharepoint.com/sites/OagHome/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "dc749619-c190-4bae-9ca4-5d36d0a8654a",
+        "PageType": 6,
+        "RootFolder": "/sites/OagHome/Lists/Imprest%20Request",
+        "ID": 1,
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "imprestRequestCombined_ViewForm": {
+      "pageUrl": "https://oagkenya.sharepoint.com/sites/OagHome/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "dc749619-c190-4bae-9ca4-5d36d0a8654a",
+        "PageType": 4,
+        "RootFolder": "/sites/OagHome/Lists/Imprest%20Request",
+        "ID": 1,
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    }
+  }
+}

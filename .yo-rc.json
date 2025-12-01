@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "imprest-request-combined",
+    "libraryId": "36a0f9a8-6043-4940-a4b0-fc4d73c2ed17",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "imprest-request-combined",
+    "solutionShortDescription": "imprest-request-combined description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "FormCustomizer"
+  }
+}

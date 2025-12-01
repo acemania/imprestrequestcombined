@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "imprest-request-combined-client-side-solution",
+    "id": "36a0f9a8-6043-4940-a4b0-fc4d73c2ed17",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "imprest-request-combined description"
+      },
+      "longDescription": {
+        "default": "imprest-request-combined description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "imprest-request-combined Feature",
+        "description": "The feature that activates elements of the imprest-request-combined solution.",
+        "id": "51803f47-70c5-47bf-8432-b5a0de749db3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/imprest-request-combined.sppkg"
+  }
+}
